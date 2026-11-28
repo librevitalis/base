@@ -1,0 +1,17 @@
+# LibreVitalis Base
+
+Exercise database. Check back later.
+
+## License
+
+Copyright 2026 Ivan Vinski.
+
+- **The content** (exercise data, text, diagrams, images) is licensed under
+  [Creative Commons Attribution 4.0](LICENSE). You may share and adapt it, including
+  commercially, as long as you give credit.
+- **The code** (any scripts and tools in this repository) is licensed under the
+  [Apache License 2.0](LICENSE-CODE).
+
+The LibreVitalis name and logo are not covered by these licenses.
+
+By contributing, you agree that your contribution is licensed under the same terms.
